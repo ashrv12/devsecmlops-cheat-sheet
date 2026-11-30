@@ -45,7 +45,7 @@ RUN mise use --global node@24 && \
 
 RUN mise use --global android-sdk@latest
 
-RUN mise use --global flutter@3.38.5
+RUN mise use --global flutter@3.47.9
 
 
 RUN mise reshim
